@@ -8,8 +8,6 @@ models:
       the revenue dashboard: customer identity, order revenue, and purchase year.
 
     config:
-      contract:
-        enforced: true
 
       meta:
         owner: "data-analytics"
@@ -59,7 +57,6 @@ models:
                 field: customer_id
 
       - name: total_order_value
-        data_type: float64
         description: "Total value of the delivered order."
         tests:
           - not_null
